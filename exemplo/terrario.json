@@ -1,0 +1,7 @@
+{
+  "ambiente": "floresta",
+  "populacao": 60,
+  "geracoes": 40,
+  "seed": 42,
+  "_nota": "Parâmetros da demo. Rode: ./bin/ara928 evoluir --ambiente floresta --populacao 60 --geracoes 40 --seed 42"
+}
